@@ -1,0 +1,14 @@
+{
+  "name": "youtube-video-downloader",
+  "version": "1.0.0",
+  "description": "Static front-end with a Node/Express backend API for preview and deployment.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.4",
+    "yt-dlp-exec": "^0.16.6"
+  }
+}
